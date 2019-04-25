@@ -10,6 +10,10 @@ Welcome to the apache-beam wiki!
 
 ## Advanced Section
 
+## Workshop Materials
+https://github.com/apache/beam/pull/8358
+
+
 
 
 
