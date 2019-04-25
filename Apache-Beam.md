@@ -5,13 +5,13 @@ Welcome to the apache-beam wiki!
 * [Hello World Pipeline](https://drive.google.com/open?id=1Ob_w8WR5gvxoOfX2PWwWCuYuoB8ioqIV-20VWuVmAVs)
 
 ## Apache Beam 101/102 Section 
+#### Workshop Materials
+https://github.com/apache/beam/pull/8358
 
 
 
 ## Advanced Section
 
-## Workshop Materials
-https://github.com/apache/beam/pull/8358
 
 
 
